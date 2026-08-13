@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**worteng/worteng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# halfik
 
-Here are some ideas to get you started:
+python • desktop ui • useful things
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=py,linux,windows,arch,git,html,css" />
+<br><br>
+
+<img src="https://github-readme-stats-fast.vercel.app/api?username=worteng&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru" />
+
+<br>
+
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=worteng&layout=compact&theme=bear&hide_border=true&locale=ru" />
+
+</div>
