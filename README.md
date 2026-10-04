@@ -26,7 +26,10 @@ mostly working with **python**, **linux** and **desktop ui** — currently also 
 custom launcher for Arizona RP with profiles, patch management, scripts and a desktop UI.
 
 **[OpenShark-R1](https://github.com/halfik24/openshark-r1)**
-linux driver and tray utility for the Attack Shark R1 mouse, built with Rust, Tauri and Svelte.
+linux driver and tray utility for the Attack Shark R1 mouse, built with Rust, Tauri and Svelte./
+
+**[AyuGramDesktop](https://github.com/halfik24/AyuGramDesktop)**
+Unofficial port of AyuGram patches (v7.0.9) forward-ported and rebased onto Telegram Desktop upstream v7.2.9.
 
 ### stack
 
