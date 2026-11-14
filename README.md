@@ -46,8 +46,8 @@ git         version control
 
 <br>
 
-<img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=halfik24&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=en" />
+<img height="160" src="https://github-stats-extended.vercel.app/api?username=halfik24&theme=bear&show_icons=true&hide_border=true&locale=en" />
 
-<img height="160" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=halfik24&layout=compact&theme=bear&hide_border=true&locale=en" />
+<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=halfik24&layout=compact&theme=bear&hide_border=true&locale=en" />
 
 </div>
